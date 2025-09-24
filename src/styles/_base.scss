@@ -1,0 +1,9 @@
+@use '../styles/variables' as v;
+
+// =============================
+// base.scss
+// =============================
+
+body {
+  font-family: v.$font-primary;
+}

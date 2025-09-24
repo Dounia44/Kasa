@@ -4,6 +4,7 @@ import About from './pages/About/About';
 import Logement from './pages/Logement/Logement';
 import NotFound from './pages/NotFound/NotFound';
 import Header from './components/Header/Header';
+import Footer from './components/Footer/Footer';
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
         <Route path="/logement" element={<Logement />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
+      <Footer />
     </Router>
   );
 }

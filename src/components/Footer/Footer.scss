@@ -1,4 +1,6 @@
 @use '../../styles/variables' as v;
+@use '../../styles/mixins' as m;
+
 .footer {
   display: flex;
   flex-direction: column;
@@ -10,7 +12,7 @@
   text-align: center;
   background-color: v.$color-black;
 
-  @media (max-width: 768px) {
+  @include m.mobile {
     gap: 15px;
   }
 
@@ -18,16 +20,16 @@
     width: 122px;
     margin-top: 37px;
 
-    @media (max-width: 768px) {
+    @include m.mobile {
       margin-top: 0;
     }
   }
 
   &__text {
     font-size: 24px;
-    width: 122px;
 
-    @media (max-width: 768px) {
+    @include m.mobile {
+      width: 122px;
       font-size: 12px;
     }
   }

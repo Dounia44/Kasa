@@ -1,7 +1,12 @@
-import './Home.scss';
+import Banner from '../../components/Banner/Banner';
+import homeBanner from '../../assets/images/home-banner.png';
 
 function Home() {
-  return <div>Page d'accueil</div>;
+  return (
+    <div>
+      <Banner image={homeBanner} text="Chez vous, partout et ailleurs" />
+    </div>
+  );
 }
 
 export default Home;

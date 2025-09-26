@@ -1,0 +1,25 @@
+@use '../../styles/variables' as v;
+@use '../../styles/mixins' as m;
+
+.home {
+  &__logements {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px 60px;
+    max-width: 1240px;
+    padding: 50px;
+    margin: 0 auto;
+    background-color: v.$color-grey-light;
+    border-radius: 25px;
+    margin-bottom: 50px;
+
+    @include m.mobile {
+      grid-template-columns: 1fr;
+      gap: 20px;
+      padding: 0;
+      background: none;
+      border-radius: 0;
+      margin-bottom: 27px;
+    }
+  }
+}

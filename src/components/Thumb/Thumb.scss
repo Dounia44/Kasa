@@ -1,0 +1,29 @@
+@use '../../styles/variables' as v;
+@use '../../styles/mixins' as m;
+
+.thumb {
+  position: relative;
+  height: 340px;
+  border-radius: 10px;
+  overflow: hidden;
+  color: v.$color-white;
+
+  @include m.mobile {
+    height: 255px;
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  &__title {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    z-index: 2;
+
+    font-size: 18px;
+    font-weight: 700;
+  }
+}

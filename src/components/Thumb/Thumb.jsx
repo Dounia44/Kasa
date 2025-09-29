@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import './Thumb.scss';
 
 function Thumb({ id, image, title }) {

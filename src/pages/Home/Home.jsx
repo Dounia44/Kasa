@@ -6,7 +6,7 @@ import homeBanner from '../../assets/images/home-banner.png';
 
 function Home() {
   return (
-    <div className="home">
+    <div className="home container">
       <Banner image={homeBanner} text="Chez vous, partout et ailleurs" />
 
       <div className="home__logements">

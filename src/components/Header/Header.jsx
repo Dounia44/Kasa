@@ -3,7 +3,7 @@ import logo from '../../assets/icones/logo.svg';
 import './Header.scss';
 function Header() {
   return (
-    <header className="header">
+    <header className="header container">
       <img src={logo} alt="Logo Kasa" className="header__logo" />
       <nav className="header__nav">
         <NavLink className="header__link" to="/" end>

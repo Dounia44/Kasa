@@ -5,7 +5,7 @@ import aboutBanner from '../../assets/images/about-banner.png';
 
 function About() {
   return (
-    <div className="about">
+    <div className="about container">
       <Banner image={aboutBanner} text="" />
       <div className="about__collapses">
         <Collapse

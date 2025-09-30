@@ -1,0 +1,11 @@
+@use '../../styles/variables' as v;
+
+.about {
+  &__collapses {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 1023px;
+    margin: 0 auto;
+  }
+}

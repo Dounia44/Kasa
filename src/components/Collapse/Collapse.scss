@@ -1,0 +1,35 @@
+@use '../../styles/variables' as v;
+
+.collapse {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 28px;
+  background-color: v.$color-primary;
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  &__title {
+    color: v.$color-white;
+  }
+
+  &__arrow {
+    transition: transform 0.3s ease;
+
+    &.open {
+      transform: rotate(180deg);
+    }
+  }
+
+  &__content {
+    padding: 10px;
+    background-color: v.$color-grey-light;
+  }
+}

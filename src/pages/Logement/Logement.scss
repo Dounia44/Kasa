@@ -1,0 +1,10 @@
+@use '../../styles/variables' as v;
+@use '../../styles/mixins' as m;
+
+.slideshow {
+  margin-bottom: 30px;
+
+  @include m.mobile {
+    margin-bottom: 15px;
+  }
+}

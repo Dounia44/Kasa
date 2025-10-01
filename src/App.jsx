@@ -9,11 +9,11 @@ const router = createBrowserRouter([
   {
     path: '/',
     element: <Layout />,
-    errorElement: <NotFound />,
     children: [
       { index: true, element: <Home /> },
       { path: 'about', element: <About /> },
       { path: 'logement/:id', element: <Logement /> },
+      { path: '404', element: <NotFound /> },
       { path: '*', element: <NotFound /> },
     ],
   },

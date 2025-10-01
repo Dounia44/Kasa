@@ -1,0 +1,52 @@
+@use '../../styles/variables' as v;
+@use '../../styles/mixins' as m;
+
+.notfound {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 139px;
+  font-weight: v.$font-weight-medium;
+  user-select: none;
+
+  @include m.mobile {
+    gap: 120px;
+  }
+
+  &__code {
+    font-size: 288px;
+    font-weight: v.$font-weight-bold;
+    line-height: 0.9;
+    margin-top: 78px;
+    color: v.$color-primary;
+
+    @include m.mobile {
+      margin-top: 100px;
+      font-size: 96px;
+    }
+  }
+
+  &__text {
+    font-size: 36px;
+    color: v.$color-primary;
+
+    @include m.mobile {
+      font-size: 18px;
+      max-width: 230px;
+      white-space: normal;
+    }
+  }
+
+  &__link {
+    font-size: 18px;
+    text-decoration: underline;
+    margin-bottom: 139px;
+
+    @include m.mobile {
+      font-size: 14px;
+      margin-bottom: 118px;
+    }
+  }
+}

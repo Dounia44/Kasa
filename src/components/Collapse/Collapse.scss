@@ -1,4 +1,5 @@
 @use '../../styles/variables' as v;
+@use '../../styles/mixins' as m;
 
 .collapse {
   width: 100%;
@@ -8,25 +9,44 @@
   &__header {
     display: flex;
     justify-content: space-between;
-    padding: 10px;
+    padding: 10px 15px;
     cursor: pointer;
     user-select: none;
+
+    @include m.mobile {
+      padding: 7px 10px;
+      align-items: center;
+    }
   }
 
   &__title {
+    font-size: 24px;
     color: v.$color-white;
+    @include m.mobile {
+      font-size: 13px;
+    }
   }
 
   &__arrow {
+    width: 24px;
     transition: transform 0.3s ease;
-
+    @include m.mobile {
+      width: 16px;
+    }
     &.open {
       transform: rotate(180deg);
     }
   }
 
   &__content {
-    padding: 10px;
+    padding: 20px;
     background-color: v.$color-grey-light;
+    font-size: 18px;
+    border-radius: 5px;
+
+    @include m.mobile {
+      padding: 15px;
+      font-size: 13px;
+    }
   }
 }

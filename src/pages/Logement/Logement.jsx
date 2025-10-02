@@ -2,6 +2,7 @@ import { useParams, Navigate } from 'react-router';
 import Slideshow from '../../components/Slideshow/Slideshow';
 import logements from '../../data/logements.json';
 import './Logement.scss';
+import Tag from '../../components/Tag/Tag';
 
 function Logement() {
   const { id } = useParams();
@@ -13,6 +14,31 @@ function Logement() {
   return (
     <div className="logement container">
       <Slideshow images={logement.pictures} />
+
+      <div className="logement__header">
+        <div className="logement__info">
+          <h1 className="logement__title">{logement.title}</h1>
+          <p className="logement__location">{logement.location}</p>
+
+          <ul className="logement__tags">
+            {logement.tags?.map((tag, index) => (
+              <Tag key={index} label={tag} />
+            ))}
+          </ul>
+        </div>
+
+        <div className="logement__host">
+          <div className="logement__host-info">
+            <p className="logement__host-name">{logement.host.name}</p>
+            <img
+              src={logement.host.picture}
+              alt={logement.host.name}
+              className="logement__host-picture"
+            />
+          </div>
+          <div className="logement__rating"></div>
+        </div>
+      </div>
     </div>
   );
 }

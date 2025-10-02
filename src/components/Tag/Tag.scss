@@ -1,0 +1,16 @@
+@use '../../styles/variables' as v;
+@use '../../styles/mixins' as m;
+
+.tag {
+  display: inline-block;
+  text-align: center;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  background: v.$color-primary;
+  color: v.$color-white;
+  white-space: nowrap;
+  min-width: 115px;
+  list-style: none;
+}

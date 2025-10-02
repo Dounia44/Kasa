@@ -1,10 +1,61 @@
 @use '../../styles/variables' as v;
 @use '../../styles/mixins' as m;
 
-.slideshow {
-  margin-bottom: 30px;
+.logement {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 
-  @include m.mobile {
-    margin-bottom: 15px;
+  &__header {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__title {
+    font-size: 36px;
+    color: v.$color-primary;
+  }
+
+  &__location {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+  &__tags {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+
+  &__host {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    &-info {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+    }
+
+    &-name {
+      font-size: 18px;
+      color: v.$color-primary;
+    }
+
+    &-picture {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+    }
+  }
+
+  .slideshow {
+    margin-bottom: 0px;
+
+    @include m.mobile {
+      margin-bottom: 15px;
+    }
   }
 }

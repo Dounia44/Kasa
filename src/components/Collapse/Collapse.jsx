@@ -1,8 +1,8 @@
-import { useState } from 'react';
+import { Children, useState } from 'react';
 import arrow from '../../assets/icones/arrow.svg';
 import './Collapse.scss';
 
-function Collapse({ title, content }) {
+function Collapse({ title, children }) {
   const [isOpen, setIsOpen] = useState(false);
   return (
     <div className="collapse">
@@ -14,12 +14,9 @@ function Collapse({ title, content }) {
           className={`collapse__arrow ${isOpen ? 'open' : ''}`}
         />
       </div>
-
-      {isOpen && (
-        <div className="collapse__content">
-          <p>{content}</p>
-        </div>
-      )}
+      <div className={`collapse__content ${isOpen ? 'open' : ''}`}>
+        {children}
+      </div>
     </div>
   );
 }

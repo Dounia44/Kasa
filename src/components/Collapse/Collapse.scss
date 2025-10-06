@@ -2,20 +2,22 @@
 @use '../../styles/mixins' as m;
 
 .collapse {
+  flex: 1;
   width: 100%;
-  border-radius: 5px;
+  border-radius: 10px;
   background-color: v.$color-primary;
 
   &__header {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     padding: 10px 15px;
     cursor: pointer;
     user-select: none;
 
     @include m.mobile {
       padding: 7px 10px;
-      align-items: center;
+      border-radius: 5px;
     }
   }
 
@@ -39,14 +41,29 @@
   }
 
   &__content {
-    padding: 20px;
+    max-height: 0;
+    overflow: hidden;
+    transition:
+      max-height 0.3s ease,
+      padding 0.3s ease;
+    padding: 0 15px;
     background-color: v.$color-grey-light;
     font-size: 18px;
-    border-radius: 5px;
+    line-height: 1.4;
+    border-radius: 0 0 10px 10px;
+
+    &.open {
+      max-height: 500px;
+      padding: 20px 15px;
+    }
 
     @include m.mobile {
-      padding: 15px;
-      font-size: 13px;
+      padding: 0 10px;
+      font-size: 12px;
+      border-radius: 0 0 5px 5px;
+      &.open {
+        padding: 15px 10px;
+      }
     }
   }
 }

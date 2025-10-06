@@ -6,6 +6,7 @@ import aboutBanner from '../../assets/images/about-banner.png';
 function About() {
   return (
     <div className="about container">
+      <h1 className="sr-only">À propos de Kasa</h1>
       <Banner image={aboutBanner} text="" />
       <div className="about__collapses">
         <Collapse title="Fiabilité">

@@ -1,10 +1,6 @@
 @use '../styles/variables' as v;
 @use '../styles/mixins' as m;
 
-// =============================
-// base.scss
-// =============================
-
 body {
   font-family: v.$font-primary;
 }
@@ -17,4 +13,18 @@ body {
   @include m.mobile {
     padding: 0 20px;
   }
+}
+
+.sr-only {
+  position: absolute;
+  inset: 0;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  clip-path: inset(50%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+  white-space: nowrap;
 }

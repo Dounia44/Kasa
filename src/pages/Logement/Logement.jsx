@@ -42,6 +42,18 @@ function Logement() {
           </div>
         </div>
       </div>
+      <div className="logement__detail">
+        <Collapse title="Description">
+          <p>{logement.description}</p>
+        </Collapse>
+        <Collapse title="Équipements">
+          <ul>
+            {logement.equipments.map((item, index) => (
+              <li key={index}>{item}</li>
+            ))}
+          </ul>
+        </Collapse>
+      </div>
     </div>
   );
 }

@@ -57,11 +57,14 @@
     }
   }
 
-  .slideshow {
-    margin-bottom: 0px;
+  &__detail {
+    display: flex;
+    gap: 76px;
+    align-items: flex-start;
+    width: 100%;
 
     @include m.mobile {
-      margin-bottom: 15px;
+      flex-direction: column;
     }
   }
 }

@@ -5,26 +5,53 @@
   display: flex;
   flex-direction: column;
   gap: 24px;
+  margin-bottom: 50px;
+
+  @include m.mobile {
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 27px;
+  }
 
   &__header {
     display: flex;
     justify-content: space-between;
+
+    @include m.mobile {
+      flex-direction: column;
+    }
   }
 
   &__title {
     font-size: 36px;
+    font-weight: 500;
     color: v.$color-primary;
+    line-height: 1.4;
+
+    @include m.mobile {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
   }
 
   &__location {
     font-size: 18px;
     margin-bottom: 20px;
+    font-weight: 500;
+
+    @include m.mobile {
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
   }
 
   &__tags {
     display: flex;
     gap: 10px;
-    margin-bottom: 24px;
+
+    @include m.mobile {
+      margin-bottom: 16px;
+    }
   }
 
   &__host {
@@ -48,12 +75,21 @@
     &-name {
       font-size: 18px;
       color: v.$color-primary;
+
+      @include m.mobile {
+        font-size: 12px;
+      }
     }
 
     &-picture {
       width: 64px;
       height: 64px;
       border-radius: 50%;
+
+      @include m.mobile {
+        width: 32px;
+        height: 32px;
+      }
     }
   }
 

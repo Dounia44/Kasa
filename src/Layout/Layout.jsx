@@ -1,17 +1,17 @@
 import Header from '../components/Header/Header';
 import Footer from '../components/Footer/Footer';
 import { Outlet } from 'react-router';
-import './Layout.scss';
+import './_Layout.scss';
 
 function Layout() {
   return (
-    <>
+    <div className="layout">
       <Header />
-      <main>
+      <main className="layout__content">
         <Outlet />
       </main>
       <Footer />
-    </>
+    </div>
   );
 }
 

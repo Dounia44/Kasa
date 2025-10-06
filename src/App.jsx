@@ -3,7 +3,7 @@ import Home from './pages/Home/Home';
 import About from './pages/About/About';
 import Logement from './pages/Logement/Logement';
 import NotFound from './pages/NotFound/NotFound';
-import Layout from './layouts/layout';
+import Layout from './Layout/Layout';
 
 const router = createBrowserRouter([
   {

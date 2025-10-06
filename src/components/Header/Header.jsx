@@ -4,7 +4,9 @@ import './Header.scss';
 function Header() {
   return (
     <header className="header container">
-      <img src={logo} alt="Logo Kasa" className="header__logo" />
+      <NavLink to="/" className="header__logo-link">
+        <img src={logo} alt="Logo Kasa" className="header__logo" />
+      </NavLink>
       <nav className="header__nav">
         <NavLink className="header__link" to="/" end>
           Accueil

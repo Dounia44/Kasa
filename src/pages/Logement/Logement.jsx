@@ -3,6 +3,7 @@ import Slideshow from '../../components/Slideshow/Slideshow';
 import logements from '../../data/logements.json';
 import './Logement.scss';
 import Tag from '../../components/Tag/Tag';
+import Rating from '../../components/Rating/Rating';
 
 function Logement() {
   const { id } = useParams();
@@ -36,7 +37,9 @@ function Logement() {
               className="logement__host-picture"
             />
           </div>
-          <div className="logement__rating"></div>
+          <div className="logement__rating">
+            <Rating value={logement.rating} />
+          </div>
         </div>
       </div>
     </div>

@@ -30,7 +30,13 @@
   &__host {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 27px;
+
+    @include m.mobile {
+      justify-content: space-between;
+      flex-direction: row-reverse;
+      align-items: center;
+    }
 
     &-info {
       display: flex;

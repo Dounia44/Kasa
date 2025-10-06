@@ -4,6 +4,7 @@ import logements from '../../data/logements.json';
 import './Logement.scss';
 import Tag from '../../components/Tag/Tag';
 import Rating from '../../components/Rating/Rating';
+import Collapse from '../../components/Collapse/Collapse';
 
 function Logement() {
   const { id } = useParams();

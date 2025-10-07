@@ -1,12 +1,47 @@
-# React + Vite
+# Kasa
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
 
-Currently, two official plugins are available:
+Projet 8 du parcours OpenClassrooms – Développeur Web.
+Ce projet consiste à développer une application web de location d’appartements entre particuliers avec React et Sass.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Objectif
 
-## Expanding the ESLint configuration
+L’objectif de ce projet est de mettre en pratique la création d’une application React complète en respectant une maquette Figma et les principes du développement front-end moderne.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation
+
+1. Cloner le projet
+   - git clone https://github.com/Dounia44/Kasa.git
+
+2. Aller dans le dossier du projet
+   - cd kasa
+
+3. Installer les dépendances
+   - npm install
+
+4. Lancer le projet
+   - npm start
+
+## Technologies
+
+- React
+- React Router
+- Sass (SCSS)
+- JavaScript (ES6+)
+
+## Structure du projet
+
+```
+src/
+│
+├── components/     # Composants réutilisables
+├── pages/          # Pages principales (Accueil, Logement, etc.)
+├── data/           # Données JSON
+├── assets/         # Images et icônes
+└── styles/         # Fichiers SCSS globaux
+```
+
+## Auteur
+
+Dounia Huber

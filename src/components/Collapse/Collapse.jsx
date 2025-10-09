@@ -1,4 +1,4 @@
-import { Children, useState } from 'react';
+import { useState } from 'react';
 import arrow from '../../assets/icones/arrow.svg';
 import './Collapse.scss';
 
